@@ -75,12 +75,14 @@ Com uma interface simples e intuitiva, o sistema visa promover a sustentabilidad
 
 ## Funcionalidades Principais
 
-**Login e Cadastro** -> Autenticação de usuários e controle de sessão;
-**Postagem de Livros** -> Permite cadastrar livros para troca ou empréstimo;
-**Avaliações** -> Usuários podem avaliar outros usuários após interações;
-**Denúncias** -> Sistema de envio de denúncias via e-mail;
-**Chat** -> Comunicação direta entre usuários logados;
-**Upload de Imagens** -> Cada livro pode conter uma imagem ilustrativa.
+| Módulo | Descrição |
+|--------|------------|
+**Login e Cadastro** | Autenticação de usuários e controle de sessão |
+**Postagem de Livros** | Permite cadastrar livros para troca ou empréstimo |
+**Avaliações** | Usuários podem avaliar outros usuários após interações |
+**Denúncias** | Sistema de envio de denúncias via e-mail |
+**Chat** | Comunicação direta entre usuários logados |
+**Upload de Imagens** | Cada livro pode conter uma imagem ilustrativa |
 
 ---
 
